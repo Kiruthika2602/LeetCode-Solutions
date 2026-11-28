@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0231-power-of-two](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0231-power-of-two) |
+| [0415-add-strings](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0415-add-strings) |
 ## String
 |  |
 | ------- |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0344-reverse-string) |
+| [0415-add-strings](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0415-add-strings) |
 ## Stack
 |  |
 | ------- |
@@ -123,4 +125,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
+## Simulation
+|  |
+| ------- |
+| [0415-add-strings](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0415-add-strings) |
 <!---LeetCode Topics End-->
