@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
 | [0704-binary-search](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0704-binary-search) |
+| [2506-count-pairs-of-similar-strings](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/2506-count-pairs-of-similar-strings) |
 ## Hash Table
 |  |
 | ------- |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+| [2506-count-pairs-of-similar-strings](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/2506-count-pairs-of-similar-strings) |
 ## Math
 |  |
 | ------- |
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0415-add-strings](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [2506-count-pairs-of-similar-strings](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/2506-count-pairs-of-similar-strings) |
 ## Stack
 |  |
 | ------- |
@@ -104,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0342-power-of-four) |
+| [2506-count-pairs-of-similar-strings](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/2506-count-pairs-of-similar-strings) |
 ## Trie
 |  |
 | ------- |
@@ -118,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/0169-majority-element) |
+| [2506-count-pairs-of-similar-strings](https://github.com/Kiruthika2602/LeetCode-Solutions/tree/master/2506-count-pairs-of-similar-strings) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
